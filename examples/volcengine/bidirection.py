@@ -33,9 +33,9 @@ class VoiceType:
     Cool = "zh_female_meilinvyou_saturn_bigtts"
     Angry = "saturn_zh_female_tiaopigongzhu_tob"
     Calm = "zh_female_jitangnv_saturn_bigtts"
-    CheerfulBoy = "saturn_zh_male_shuanglangshaonian_tob"
-    RecklessBoy = "saturn_zh_male_tiancaitongzhuo_tob"
-    SternQuiet = "zh_male_m191_uranus_bigtts"
+    CheerfulBoy = "zh_male_taocheng_uranus_bigtts"
+    RecklessBoy = "saturn_zh_male_shuanglangshaonian_tob"
+    SternQuiet = "saturn_zh_male_tiancaitongzhuo_tob"
     GentleCaring = "zh_male_m191_uranus_bigtts"
 
 class VoiceConfig:
